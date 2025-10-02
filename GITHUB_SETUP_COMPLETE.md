@@ -42,7 +42,7 @@ Once your repository is set up, update the app:
 
 1. **Update `UpdateService._baseUrl`** in `lib/services/update_service.dart`:
    ```dart
-   static const String _baseUrl = 'https://raw.githubusercontent.com/YOUR_USERNAME/phrasepacks/main';
+   static const String _baseUrl = 'https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main';
    ```
 
 2. **Uncomment the update code** in `UpdateService.checkForUpdates()`:
@@ -66,7 +66,7 @@ Once your repository is set up, update the app:
 8. **Audio is generated on-demand using TTS** (no files needed)
 
 ### Update Process
-1. **Version Check**: App calls `https://raw.githubusercontent.com/mike14082025/phrasepacks/main/version.json`
+1. **Version Check**: App calls `https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/version.json`
 2. **Pack Download**: App downloads updated JSON packs
 3. **Image Download**: App downloads new images
 4. **Database Sync**: App updates local SQLite with new data
@@ -144,8 +144,8 @@ Once your repository is set up, update the app:
 
 ### Test URLs
 Test these URLs in your browser to ensure they work:
-- `https://raw.githubusercontent.com/mike14082025/phrasepacks/main/version.json`
-- `https://raw.githubusercontent.com/mike14082025/phrasepacks/main/restaurant.json`
+- `https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/version.json`
+- `https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/restaurant.json`
 
 **Note**: No image URLs to test since we're using Material Design Icons!
 

@@ -46,7 +46,7 @@ All JSON files are now properly formatted and ready to upload to GitHub:
 ### **Step 3: Update App Configuration**
 1. **Update `UpdateService._baseUrl`** in `lib/services/update_service.dart`:
    ```dart
-   static const String _baseUrl = 'https://raw.githubusercontent.com/YOUR_USERNAME/phrasepacks/main';
+   static const String _baseUrl = 'https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main';
    ```
 
 2. **Uncomment the update code** in `UpdateService.checkForUpdates()`:

@@ -5,7 +5,7 @@
 ### **1. Add New Phrases**
 ```bash
 # Clone your repo (if not already done)
-git clone https://github.com/mike14082025/phrasepacks.git
+git clone https://github.com/thetzawlatt77-cell/phrasepacks.git
 cd phrasepacks
 
 # Edit your JSON files (add new phrases)
@@ -23,16 +23,16 @@ cd phrasepacks
     {
       "id": 11,
       "subcategory_id": 1,
-      "image": "https://raw.githubusercontent.com/mike14082025/phrasepacks/main/images/juice.png",
+      "image": "https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/images/juice.png",
       "translations": {
         "en": "Juice",
         "vi": "Nước ép", 
         "my": "ဖျော်ရည်"
       },
       "audio": {
-        "en": "https://raw.githubusercontent.com/mike14082025/phrasepacks/main/audio/juice_en.mp3",
-        "vi": "https://raw.githubusercontent.com/mike14082025/phrasepacks/main/audio/juice_vi.mp3",
-        "my": "https://raw.githubusercontent.com/mike14082025/phrasepacks/main/audio/juice_my.mp3"
+        "en": "https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/audio/juice_en.mp3",
+        "vi": "https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/audio/juice_vi.mp3",
+        "my": "https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/audio/juice_my.mp3"
       }
     }
   ]
@@ -63,7 +63,7 @@ git push origin main
 python test_github_urls.py
 
 # Or manually test in browser:
-# https://raw.githubusercontent.com/mike14082025/phrasepacks/main/restaurant.json
+# https://raw.githubusercontent.com/thetzawlatt77-cell/phrasepacks/main/restaurant.json
 ```
 
 ## 🔄 **Update Triggers**
