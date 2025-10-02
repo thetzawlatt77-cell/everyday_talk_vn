@@ -1,0 +1,15 @@
+This directory contains placeholder images for the new features.
+
+The following images are referenced in the code:
+- tet_festival.jpg
+- mid_autumn.jpg  
+- hung_kings.jpg
+- hoi_an_lanterns.jpg
+- pho.jpg
+- banh_mi.jpg
+- bun_cha.jpg
+- hanoi_cultural.jpg
+- saigon_food.jpg
+- halong_kayak.jpg
+
+These are placeholder references and can be replaced with actual images later.
